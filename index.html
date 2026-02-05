@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>东京国际学校入学咨询 | 为华人家庭量身定制</title>
+    <meta name="description" content="专业的东京国际学校入学咨询服务，为在东京的华人家庭提供学校匹配、笔试面试培训、全程中文陪同服务。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">东京国际学校咨询</span>
+            </div>
+            <button class="nav-toggle" id="navToggle" aria-label="导航菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">首页</a></li>
+                <li><a href="#services" class="nav-link">服务</a></li>
+                <li><a href="#schools" class="nav-link">学校</a></li>
+                <li><a href="#cases" class="nav-link">案例</a></li>
+                <li><a href="#contact" class="nav-link">联系</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="hero-pattern"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-badge">专业 · 中文 · 全程陪伴</div>
+            <h1 class="hero-title">
+                为在东京的华人家庭<br>
+                <span class="highlight">找到孩子最适合的国际学校</span>
+            </h1>
+            <p class="hero-subtitle">
+                从咨询评估到成功入学，提供专业的学校匹配、考试培训、面试翻译全套服务
+            </p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">
+                    <span>免费咨询</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7.5 15L12.5 10L7.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <button class="btn btn-secondary" onclick="openQuiz()">
+                    学校匹配测试
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">150+</div>
+                    <div class="stat-label">成功案例</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">25+</div>
+                    <div class="stat-label">合作学校</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">98%</div>
+                    <div class="stat-label">满意度</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下滚动</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M12 5V19M12 19L5 12M12 19L19 12" stroke="currentColor" stroke-width="2"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Trust Section -->
+    <section class="trust-section">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <div class="trust-icon">💬</div>
+                    <div class="trust-quote">"终于找到能用中文详细解释日本国际学校体系的专业人士了！"</div>
+                    <div class="trust-author">— 王女士，孩子就读于圣心国际学校</div>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-icon">🎯</div>
+                    <div class="trust-quote">"一次性帮我们找到了最适合孩子的IB学校，省去了好多弯路。"</div>
+                    <div class="trust-author">— 李先生，孩子就读于东京美国学校</div>
+                </div>
+                <div class="trust-card">
+                    <div class="trust-icon">✨</div>
+                    <div class="trust-quote">"面试翻译非常专业，让我们和学校沟通零障碍。"</div>
+                    <div class="trust-author">— 张女士，孩子就读于西町国际学校</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">我们的服务</h2>
+                <p class="section-subtitle">从第一次咨询到成功入学，全程专业陪伴</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon">🔍</div>
+                    <h3 class="service-title">入学咨询与学校匹配</h3>
+                    <p class="service-description">
+                        基于孩子的年龄、性格、语言能力和家庭预算，为您量身推荐最适合的国际学校
+                    </p>
+                    <ul class="service-features">
+                        <li>一对一深度咨询</li>
+                        <li>详细学校对比报告</li>
+                        <li>陪同访校与翻译</li>
+                        <li>入学申请指导</li>
+                    </ul>
+                    <div class="service-price">咨询详情</div>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="service-card featured">
+                    <div class="featured-badge">最受欢迎</div>
+                    <div class="service-icon">📚</div>
+                    <h3 class="service-title">笔试面试培训</h3>
+                    <p class="service-description">
+                        针对目标学校的入学考试，提供学科辅导和面试技巧培训
+                    </p>
+                    <ul class="service-features">
+                        <li>英语/数学强化辅导</li>
+                        <li>模拟面试训练</li>
+                        <li>日本教育文化适应</li>
+                        <li>家长面试准备</li>
+                    </ul>
+                    <div class="service-price">线上/线下授课</div>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon">🗣️</div>
+                    <h3 class="service-title">面试翻译与陪同</h3>
+                    <p class="service-description">
+                        专业教育领域翻译，确保您和学校之间的顺畅沟通
+                    </p>
+                    <ul class="service-features">
+                        <li>入学面试现场翻译</li>
+                        <li>家长会议翻译</li>
+                        <li>文件材料翻译</li>
+                        <li>紧急问题协调</li>
+                    </ul>
+                    <div class="service-price">灵活预约</div>
+                </div>
+            </div>
+
+            <!-- Process Timeline -->
+            <div class="process-section">
+                <h3 class="process-title">服务流程</h3>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h4>初步咨询</h4>
+                            <p>了解孩子情况和家庭需求</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h4>学校匹配</h4>
+                            <p>推荐3-5所最适合的学校</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h4>考试培训</h4>
+                            <p>针对性辅导提升通过率</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h4>入学陪同</h4>
+                            <p>全程协助直到成功入学</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schools Section -->
+    <section id="schools" class="schools-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">东京国际学校导览</h2>
+                <p class="section-subtitle">了解东京主要国际学校的特点与入学要求</p>
+            </div>
+
+            <!-- Filter Tabs -->
+            <div class="school-filters">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="ib">IB课程</button>
+                <button class="filter-btn" data-filter="american">美式</button>
+                <button class="filter-btn" data-filter="british">英式</button>
+            </div>
+
+            <!-- Schools Grid -->
+            <div class="schools-grid">
+                <div class="school-card" data-category="american">
+                    <div class="school-image">
+                        <div class="school-tag">美式课程</div>
+                        <div class="school-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">ASIJ</div>
+                    </div>
+                    <div class="school-content">
+                        <h3 class="school-name">东京美国学校</h3>
+                        <div class="school-info">
+                            <span class="info-tag">💰 年费: ¥2,800,000</span>
+                            <span class="info-tag">👥 师生比: 1:7</span>
+                        </div>
+                        <p class="school-description">
+                            东京历史最悠久的国际学校之一，提供完整的K-12美式教育，AP课程选择丰富。
+                        </p>
+                        <button class="school-btn" onclick="openSchoolDetail('asij')">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="school-card" data-category="ib">
+                    <div class="school-image">
+                        <div class="school-tag">IB课程</div>
+                        <div class="school-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">KIST</div>
+                    </div>
+                    <div class="school-content">
+                        <h3 class="school-name">K International School Tokyo</h3>
+                        <div class="school-info">
+                            <span class="info-tag">💰 年费: ¥2,200,000</span>
+                            <span class="info-tag">👥 师生比: 1:8</span>
+                        </div>
+                        <p class="school-description">
+                            全IB课程体系，从PYP到DP，注重探究式学习，华人学生比例适中。
+                        </p>
+                        <button class="school-btn" onclick="openSchoolDetail('kist')">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="school-card" data-category="british">
+                    <div class="school-image">
+                        <div class="school-tag">英式课程</div>
+                        <div class="school-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">BST</div>
+                    </div>
+                    <div class="school-content">
+                        <h3 class="school-name">英国学校东京</h3>
+                        <div class="school-info">
+                            <span class="info-tag">💰 年费: ¥2,500,000</span>
+                            <span class="info-tag">👥 师生比: 1:9</span>
+                        </div>
+                        <p class="school-description">
+                            遵循英国国家课程，提供IGCSE和A-Level，适合计划赴英深造的家庭。
+                        </p>
+                        <button class="school-btn" onclick="openSchoolDetail('bst')">查看详情</button>
+                    </div>
+                </div>
+
+                <div class="school-card" data-category="ib">
+                    <div class="school-image">
+                        <div class="school-tag">IB课程</div>
+                        <div class="school-placeholder" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">Nishimachi</div>
+                    </div>
+                    <div class="school-content">
+                        <h3 class="school-name">西町国际学校</h3>
+                        <div class="school-info">
+                            <span class="info-tag">💰 年费: ¥2,000,000</span>
+                            <span class="info-tag">👥 师生比: 1:6</span>
+                        </div>
+                        <p class="school-description">
+                            小班教学，强调日美双文化教育，中文课程可选，社区氛围温馨。
+                        </p>
+                        <button class="school-btn" onclick="openSchoolDetail('nishimachi')">查看详情</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admission Calendar -->
+            <div class="admission-calendar">
+                <h3 class="calendar-title">📅 2026年入学时间表</h3>
+                <div class="calendar-grid">
+                    <div class="calendar-item">
+                        <div class="month">3月</div>
+                        <div class="event">春季学期申请截止</div>
+                    </div>
+                    <div class="calendar-item">
+                        <div class="month">6月</div>
+                        <div class="event">秋季学期报名开始</div>
+                    </div>
+                    <div class="calendar-item">
+                        <div class="month">9月</div>
+                        <div class="event">主要入学季</div>
+                    </div>
+                    <div class="calendar-item">
+                        <div class="month">11月</div>
+                        <div class="event">春季学期报名开始</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Cases Section -->
+    <section id="cases" class="cases-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">成功案例</h2>
+                <p class="section-subtitle">真实家庭的入学故事</p>
+            </div>
+
+            <div class="cases-slider">
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-avatar">王</div>
+                        <div class="case-meta">
+                            <div class="case-name">王同学</div>
+                            <div class="case-school">入读：东京美国学校 G7</div>
+                        </div>
+                    </div>
+                    <div class="case-story">
+                        <p><strong>背景：</strong>从上海转学至东京，英语基础一般，担心跟不上纯英文教学。</p>
+                        <p><strong>挑战：</strong>孩子对陌生环境有抵触情绪，家长对美式教育体系不了解。</p>
+                        <p><strong>我们的帮助：</strong>提供了3个月的英语强化培训，陪同访校让孩子提前适应环境，为家长详细解释美式教育理念。</p>
+                        <p><strong>结果：</strong>成功通过入学考试，现在已经完全适应学校生活，英语进步显著。</p>
+                    </div>
+                    <div class="case-quote">
+                        "感谢顾问老师的耐心指导，让我们一家人在东京的新生活有了完美的开始！"
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-avatar">李</div>
+                        <div class="case-meta">
+                            <div class="case-name">李同学</div>
+                            <div class="case-school">入读：K International School G4</div>
+                        </div>
+                    </div>
+                    <div class="case-story">
+                        <p><strong>背景：</strong>在日本出生长大，想要接受国际化教育但保留中文能力。</p>
+                        <p><strong>挑战：</strong>多所学校选择困难，不确定IB课程是否适合孩子。</p>
+                        <p><strong>我们的帮助：</strong>详细对比5所学校的课程体系和文化氛围，推荐了最适合的KIST，并提供了IB课程的深度解析。</p>
+                        <p><strong>结果：</strong>孩子非常喜欢探究式学习，在学校表现优异，中文能力也通过周末补习保持良好。</p>
+                    </div>
+                    <div class="case-quote">
+                        "专业的建议让我们省去了好多弯路，找到了真正适合孩子的学校。"
+                    </div>
+                </div>
+
+                <div class="case-card">
+                    <div class="case-header">
+                        <div class="case-avatar">张</div>
+                        <div class="case-meta">
+                            <div class="case-name">张同学</div>
+                            <div class="case-school">入读：西町国际学校 G5</div>
+                        </div>
+                    </div>
+                    <div class="case-story">
+                        <p><strong>背景：</strong>父母工作繁忙，希望找到温馨的小规模学校。</p>
+                        <p><strong>挑战：</strong>面试时语言沟通困难，不了解日本国际学校的面试礼仪。</p>
+                        <p><strong>我们的帮助：</strong>提供面试翻译服务，事前进行多次模拟面试训练，教授日本教育文化常识。</p>
+                        <p><strong>结果：</strong>面试表现出色，顺利入学，学校的小班制和双语环境非常适合孩子。</p>
+                    </div>
+                    <div class="case-quote">
+                        "面试翻译太专业了，让我们和学校的沟通完全无障碍，非常感谢！"
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Display -->
+            <div class="stats-display">
+                <div class="stat-block">
+                    <div class="stat-big">95%</div>
+                    <div class="stat-desc">首选学校录取率</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-big">2-3个月</div>
+                    <div class="stat-desc">平均入学周期</div>
+                </div>
+                <div class="stat-block">
+                    <div class="stat-big">150+</div>
+                    <div class="stat-desc">成功案例</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">常见问题</h2>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>什么时候开始准备国际学校申请比较合适？</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>建议至少提前6-12个月开始准备。这样有充足的时间进行学校调研、语言培训、准备申请材料和参加入学考试。如果孩子的英语基础较弱，建议提前更长时间开始英语强化训练。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>东京国际学校的学费大概是多少？</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>东京国际学校的年学费一般在180万-300万日元之间，具体取决于学校和年级。此外还需要考虑入学金（约30-50万日元）、校车费、午餐费等额外费用。我们可以根据您的预算推荐合适的学校。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>孩子英语不好可以申请国际学校吗？</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>可以申请，但需要根据孩子的年龄和英语水平选择合适的学校。一些学校提供EAL（英语作为附加语言）支持课程，帮助非英语母语学生适应。我们可以为孩子提供针对性的英语培训，提升入学考试通过率。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>IB、AP、A-Level课程有什么区别？</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>IB是国际通用的完整课程体系，强调全人教育和探究式学习；AP是美国大学先修课程，适合计划赴美留学的学生；A-Level是英国高中课程，适合申请英国大学。每种课程各有特点，我们会根据孩子的未来规划推荐最合适的体系。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>你们的服务费用是多少？</span>
+                        <svg class="faq-icon" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <div class="faq-answer">
+                        <p>我们提供不同的服务套餐，费用根据服务内容而定。首次咨询免费，之后会根据您选择的服务（学校匹配、考试培训、面试翻译等）提供详细报价。欢迎联系我们获取个性化方案和报价。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 class="contact-title">开始您的咨询之旅</h2>
+                    <p class="contact-subtitle">让我们帮您找到最适合孩子的国际学校</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">📱</div>
+                            <div>
+                                <div class="contact-label">微信咨询</div>
+                                <div class="contact-value">扫描右侧二维码</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📧</div>
+                            <div>
+                                <div class="contact-label">邮箱</div>
+                                <div class="contact-value">info@tokyo-school.com</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <div class="contact-label">办公地点</div>
+                                <div class="contact-value">东京都港区六本木</div>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon">⏰</div>
+                            <div>
+                                <div class="contact-label">工作时间</div>
+                                <div class="contact-value">周一至周六 9:00-18:00</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="wechat-qr">
+                        <div class="qr-placeholder">
+                            <div class="qr-code">微信二维码</div>
+                            <p>扫码添加咨询顾问</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <h3 class="form-title">预约免费咨询</h3>
+                        
+                        <div class="form-group">
+                            <label for="name">家长姓名 *</label>
+                            <input type="text" id="name" name="name" required placeholder="请输入您的姓名">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">联系电话 *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="请输入您的电话">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="childAge">孩子年龄 *</label>
+                            <select id="childAge" name="childAge" required>
+                                <option value="">请选择</option>
+                                <option value="3-5">3-5岁（幼儿园）</option>
+                                <option value="6-11">6-11岁（小学）</option>
+                                <option value="12-14">12-14岁（初中）</option>
+                                <option value="15-18">15-18岁（高中）</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">需要的服务</label>
+                            <select id="service" name="service">
+                                <option value="">请选择</option>
+                                <option value="consult">入学咨询与学校匹配</option>
+                                <option value="training">笔试面试培训</option>
+                                <option value="translation">面试翻译</option>
+                                <option value="all">全套服务</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">其他需求</label>
+                            <textarea id="message" name="message" rows="4" placeholder="请简单描述您的情况和需求"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            提交咨询申请
+                        </button>
+
+                        <p class="form-note">我们会在24小时内与您联系</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <p>专注于为在东京的华人家庭提供专业的国际学校入学咨询服务，让每个孩子都能找到最适合的成长环境。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">服务介绍</a></li>
+                        <li><a href="#schools">学校导览</a></li>
+                        <li><a href="#cases">成功案例</a></li>
+                        <li><a href="#contact">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>联系方式</h4>
+                    <ul class="footer-contact">
+                        <li>📧 info@tokyo-school.com</li>
+                        <li>📍 东京都港区六本木</li>
+                        <li>⏰ 周一至周六 9:00-18:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 东京国际学校咨询. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quiz Modal -->
+    <div class="modal" id="quizModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeQuiz()">&times;</button>
+            <h3 class="modal-title">学校匹配快速测试</h3>
+            <form id="quizForm" class="quiz-form">
+                <div class="quiz-question">
+                    <label>1. 孩子目前的年龄段？</label>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="age" value="kindergarten"> 3-5岁</label>
+                        <label><input type="radio" name="age" value="elementary"> 6-11岁</label>
+                        <label><input type="radio" name="age" value="middle"> 12-14岁</label>
+                        <label><input type="radio" name="age" value="high"> 15-18岁</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <label>2. 年度预算范围（学费）？</label>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="budget" value="low"> 150-200万日元</label>
+                        <label><input type="radio" name="budget" value="mid"> 200-250万日元</label>
+                        <label><input type="radio" name="budget" value="high"> 250万日元以上</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <label>3. 偏好的课程体系？</label>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="curriculum" value="ib"> IB课程</label>
+                        <label><input type="radio" name="curriculum" value="american"> 美式课程</label>
+                        <label><input type="radio" name="curriculum" value="british"> 英式课程</label>
+                        <label><input type="radio" name="curriculum" value="any"> 不确定/都可以</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question">
+                    <label>4. 孩子的英语水平？</label>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="english" value="native"> 母语水平</label>
+                        <label><input type="radio" name="english" value="good"> 良好</label>
+                        <label><input type="radio" name="english" value="basic"> 基础</label>
+                        <label><input type="radio" name="english" value="beginner"> 初学者</label>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">查看推荐学校</button>
+            </form>
+            <div id="quizResult" class="quiz-result" style="display: none;">
+                <!-- Results will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
